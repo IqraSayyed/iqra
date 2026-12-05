@@ -1,0 +1,365 @@
+{
+  "generatedAt": "2026-12-05T14:22:39.525Z",
+  "source": {
+    "provider": "GitHub REST API",
+    "username": "IqraSayyed",
+    "endpoints": [
+      "/users/IqraSayyed",
+      "/users/IqraSayyed/repos",
+      "/repos/{owner}/{repo}/languages",
+      "/repos/{owner}/{repo}/readme"
+    ]
+  },
+  "profile": {
+    "login": "IqraSayyed",
+    "name": "Iqra Sayyed",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/216376239?v=4",
+    "htmlUrl": "https://github.com/IqraSayyed",
+    "company": null,
+    "blog": null,
+    "location": null,
+    "email": null,
+    "twitterUsername": null,
+    "bio": null,
+    "publicRepos": 11,
+    "followers": 13,
+    "following": 14,
+    "createdAt": "2025-06-15T06:51:06Z",
+    "updatedAt": "2026-11-15T17:02:48Z",
+    "readme": "# Hey, I'm iqra! 🪄\n\n**A data science student with too many ideas and not enough hours in a day.**\n\nI started with curiosity, stayed for the problem-solving, and somehow ended up enjoying the process of turning messy data into something meaningful.\n\nI'm into data, technology, AI and building things that actually make sense (eventually).\n\nUsually found:\n- Building projects, breaking things, fixing them (sometimes), and learning something new every day.\n  \nI believe in figuring things out, asking too many questions, and learning by doing.\n\n**Still a work in progress. so is my code.**\n\n> Curious by nature. Analytical by choice. Building as i go.\n\nLet's connect: [linkedin](https://linkedin.com/in/iqra-sayyed-20995a377/)\n"
+  },
+  "repos": [
+    {
+      "name": "iqra",
+      "fullName": "IqraSayyed/iqra",
+      "visibility": "public",
+      "description": "Hey there, this is a portfolio. currently under development but soon it will become something worth looking into,",
+      "url": "https://github.com/IqraSayyed/iqra",
+      "homepage": null,
+      "language": null,
+      "languages": {},
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 1,
+      "createdAt": "2026-12-05T12:49:54Z",
+      "pushedAt": "2026-12-05T13:48:02Z",
+      "archived": false,
+      "readme": "# iqra\nHey there, this is a portfolio. currently under development but soon it will become something worth looking into,\n"
+    },
+    {
+      "name": "One-Random-Thing",
+      "fullName": "IqraSayyed/One-Random-Thing",
+      "visibility": "public",
+      "description": "A small interactive website that gives you one random thing to do, built with HTML, CSS, and JavaScript.",
+      "url": "https://github.com/IqraSayyed/One-Random-Thing",
+      "homepage": "https://iqrasayyed.github.io/One-Random-Thing/",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 863,
+        "CSS": 838,
+        "HTML": 667
+      },
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2026-10-02T06:42:12Z",
+      "pushedAt": "2026-12-05T12:40:17Z",
+      "archived": false,
+      "readme": ""
+    },
+    {
+      "name": "stock-price-forecasting",
+      "fullName": "IqraSayyed/stock-price-forecasting",
+      "visibility": "public",
+      "description": "Stock price decomposition and 5-day forecasting using moving averages and weekday seasonality.",
+      "url": "https://github.com/IqraSayyed/stock-price-forecasting",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 34079
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2026-07-16T17:46:17Z",
+      "pushedAt": "2026-07-16T17:54:13Z",
+      "archived": false,
+      "readme": "# 📈 Stock Price Forecasting using Time Series Analysis\n\nThis project performs **time series decomposition and short-term stock price forecasting** using historical stock market data of **InterGlobe Aviation Limited (INDIGO)**.\n\nThe project analyzes the trend and weekday seasonality in stock prices and generates a forecast for the next **5 trading days**.\n\n## 🎯 Project Objective\n\nThe main objectives of this project are:\n\n- Analyze historical stock closing prices\n- Calculate the trend using a **4-day Moving Average**\n- Identify **weekday-based seasonality**\n- Decompose the stock price into trend and seasonal components\n- Forecast stock prices for the next **5 trading days**\n\n## 📊 Methodology\n\nThe project follows these steps:\n\n1. Import and preprocess historical stock data\n2. Convert the date column into datetime format\n3. Clean and convert closing prices into numeric values\n4. Calculate a **4-day moving average** to identify the trend\n5. Calculate detrended stock prices\n6. Determine seasonality for each weekday from Monday to Friday\n7. Generate the next 5 trading dates\n8. Project the trend for the forecast period\n9. Add the corresponding weekday seasonal component\n10. Calculate the final forecast\n\n### Forecast Formula\n\n**Forecast = Trend + Seasonal Component**\n\n## 🛠️ Technologies Used\n\n- Python\n- Pandas\n- NumPy\n- Matplotlib\n- Jupyter Notebook\n\n## 📁 Project Structure\n\n- `INDIGO.ipynb` — Complete time series analysis and forecasting notebook\n\n## 📌 Final Output\n\nThe final forecast contains:\n\n- Date\n- Day Name\n- Trend\n- Seasonal Component\n- Forecasted Stock Price\n\n## 📚 Concepts Applied\n\n- Time Series Analysis\n- Moving Average\n- Trend Analysis\n- Time Series Decomposition\n- Weekday Seasonality\n- Linear Trend Projection\n- Stock Price Forecasting\n\n## ⚠️ Disclaimer\n\nThis project is created for educational purposes only. The forecast is based on historical data and statistical techniques and should not be considered financial or investment advice.\n\n## 👩‍💻 Author\n\n**Iqra Sayyed**  \nB.Sc. Data Science Student\n"
+    },
+    {
+      "name": "glamour-us",
+      "fullName": "IqraSayyed/glamour-us",
+      "visibility": "public",
+      "description": "A context-aware skincare recommendation engine that builds personalized routines based on skin profile, goals, budget, and existing products.",
+      "url": "https://github.com/IqraSayyed/glamour-us",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 156855,
+        "Jupyter Notebook": 24205
+      },
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2026-08-08T15:09:52Z",
+      "pushedAt": "2026-08-09T17:03:53Z",
+      "archived": false,
+      "readme": "# glamour-us ✨\n\n**Context-aware beauty recommendation engine.** Build a personalized skincare\nroutine from your skin profile, goals, budget, and existing products — with a\ndeterministic, explainable ranking pipeline and offline evaluation.\n\nBuilt from the spec documents in `docs/` (spec-driven development). The engine\nis recommendation-first, LLM-free, and 100% local / zero-cost.\n\n---\n\n## Quick start\n\nPrerequisites: [uv](https://docs.astral.sh/uv/) (Python 3.13 is managed by uv).\n\n```bash\n# 1. Install dependencies (creates .venv, writes uv.lock)\nuv sync\n\n# 2. Place the Sephora dataset in data/raw/ (see \"Dataset\" below), then:\nuv run python scripts/preprocess.py    # cleaning + features + item-item CF\nuv run python scripts/build_index.py   # embeddings + FAISS index (downloads model once)\n\n# 3. Run the API\nuv run python -m glamour_us.main        # http://127.0.0.1:8000/docs\n\n# 4. Run the testing UI (in another terminal)\nuv run streamlit run streamlit_app/app.py\n```\n\nFirst run downloads the `all-MiniLM-L6-v2` embedding model (~90 MB) from\nHugging Face Hub; afterwards everything is offline.\n\n## Pipeline (one command)\n\n```bash\nuv run python scripts/preprocess.py   # raw CSVs -> processed parquet + CF matrix\nuv run python scripts/build_index.py  # search_text -> embeddings -> products.faiss\n```\n\n## Verify\n\n```bash\nuv run python scripts/smoke_test.py   # end-to-end recommendation smoke test\nuv run pytest tests -q                # unit + integration tests (TC-01..TC-08)\nuv run ruff check src scripts tests   # lint\n```\n\n## Dataset\n\n**Sephora Products and Skincare Reviews** (Kaggle). Audited before use — the\nschema below is the *actual* downloaded schema (see `reports/data_audit.md`):\n\n- `data/raw/product_info.csv` — 8,494 products; `product_id`, `product_name`,\n  `brand_name`, `rating`, `reviews`, `loves_count`, `price_usd`,\n  `ingredients`, `highlights`, `primary/secondary/tertiary_category`,\n  `out_of_stock`, …\n- `data/raw/reviews_*.csv` — 1,094,411 reviews (5 shards); `author_id`,\n  `product_id`, `rating`, `is_recommended`, `submission_time`, `review_text`,\n  `skin_type`, …\n\nBoth `data/` and `docs/` are gitignored: the data is not redistributed\n(license permitting local use only) and the specs remain private context.\nGenerated indexes are also ignored (`indexes/`, rebuilt by\n`scripts/build_index.py`). Products map to routine categories via\n`configs/taxonomy.yaml` (values taken verbatim from the audited categories —\n1,865 products map to 8 steps). The full Phase 1 audit is reproducible as\n`notebooks/data_audit.ipynb`.\n\n## Architecture\n\n```\nStreamlit UI ──► FastAPI ──► Recommendation Service\n                                ├─ Routine Planner      (configs/routine.yaml, deterministic)\n                                ├─ Semantic Retrieval   (all-MiniLM-L6-v2 + FAISS, top-400)\n                                ├─ Hybrid Scorer        (0.45 semantic + 0.20 preference\n                                │                        + 0.15 quality + 0.10 collaborative\n                                │                        + 0.10 novelty; weights in ranking.yaml)\n                                ├─ Collaborative Signal (item-item cosine, review interactions)\n                                ├─ Re-ranker            (MMR diversity, exclusions, dedupe)\n                                ├─ Budget Optimizer     (exact DP; infeasible -> max-coverage fallback)\n                                └─ Explanations         (deterministic, from ranking features)\n```\n\nThe API is independent of the UI: `streamlit_app/app.py` uses the in-process\nservice by default; set `GLAMOUR_API_URL=http://127.0.0.1:8000` to route it\nthrough the HTTP boundary instead.\n\n### API endpoints\n\n| Method | Path                  | Purpose                                    |\n|--------|-----------------------|--------------------------------------------|\n| GET    | `/health`             | health check                               |\n| POST   | `/routine`            | build a personalized routine               |\n| POST   | `/recommend`          | top products for one routine step          |\n| GET    | `/products/{id}`      | product metadata                           |\n| POST   | `/products/search`    | natural-language product search            |\n| POST   | `/products/similar`   | alternatives to a liked product            |\n| POST   | `/feedback`           | like / dislike / save / add_to_routine     |\n\n## Evaluation\n\n```bash\nuv run python scripts/evaluate.py   # writes reports/*\n```\n\nTemporal split (cutoff `2022-01-01`; 300 users, ≥3 train / ≥1 test\ninteractions) with five models:\n\n| model          | ndcg@10 | map@10 | coverage | novelty | diversity@10 |\n|----------------|--------:|-------:|---------:|--------:|--------------:|\n| popularity     |  0.0000 | 0.0000 |    0.005 |   0.026 |         0.000 |\n| content_tfidf  |  0.0053 | 0.0023 |    0.525 |   0.306 |         0.255 |\n| semantic       |  0.0045 | 0.0025 |    0.403 |   0.327 |         0.263 |\n| hybrid         |  0.0074 | 0.0030 |    0.123 |   0.344 |         0.280 |\n| hybrid + rerank|  0.0072 | 0.0028 |    0.121 |   0.346 |         0.300 |\n\nHybrid ranking beats every baseline on ranking quality; re-ranking trades a\nsliver of NDCG for measurably higher diversity. Latency for a full routine\nbuild: **p50 290 ms / p95 300 ms** (local, CPU).\n\n*The absolute metric values are low because relevance is defined by\ntest-window positive interactions over a 1,865-item pool — expected for this\nevaluation style. They are offline proxies, not business conversion metrics.*\n\n### Test cases (from the test plan)\n\n| ID   | Scenario                | Where                                  |\n|------|-------------------------|----------------------------------------|\n| TC-01| Successful routine      | `tests/integration/test_api.py::test_tc01_successful_routine` |\n| TC-02| Cold-start user         | `...::test_tc02_cold_start_user`       |\n| TC-03| Existing products       | `...::test_tc03_existing_product_not_replaced` |\n| TC-04| Budget constraint       | `...::test_tc04_budget_constraint_partial_routine` |\n| TC-05| No strong match         | `...::test_tc05_no_strong_match_fallback` |\n| TC-06| Diversity               | `...::test_tc06_diversity`             |\n| TC-07| Exclusion               | `...::test_tc07_exclusion`             |\n| TC-08| Invalid input           | `...::test_tc08_invalid_input`         |\n\n## Known limitations\n\n- Reviews cover only 2,351 of 8,494 products; items without interactions\n  receive no collaborative signal (weight is redistributed, never faked).\n- The routine structure is a project-owned abstraction (config), not medical\n  guidance; the UI says so.\n- Offline metrics ≠ business metrics (CTR, AOV) — those need real event data.\n- `all-MiniLM-L6-v2` is intentionally small: zero cost, CPU-friendly, less\n  expressive than larger models.\n\n## Documentation\n\nThe full spec set lives in `docs/` (project brief, PRD, SRS, HLD, LLD, data\nspec, methodology, API spec, UI spec, test plan, ADRs, implementation plan,\nagent spec). Reports: `reports/data_audit.md`, `reports/evaluation_summary.md`.\n"
+    },
+    {
+      "name": "MicroRedis",
+      "fullName": "IqraSayyed/MicroRedis",
+      "visibility": "public",
+      "description": "A multi-threaded Redis clone in Python with TCP networking, command parsing, and AOF persistence",
+      "url": "https://github.com/IqraSayyed/MicroRedis",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 31468
+      },
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2026-09-02T12:54:18Z",
+      "pushedAt": "2026-09-02T13:40:52Z",
+      "archived": false,
+      "readme": "# Mini-Redis: A Python Implementation\n\nA miniature Redis clone built from scratch in Python to learn database internals, networking, and system design.\n\n## Features\n\n### Phase 1: Core In-Memory Engine\n- Key-value storage using Python dictionaries\n- Basic operations: SET, GET, DELETE\n\n### Phase 2: Command Parser & Dispatcher\n- Text command parsing (Redis-like syntax)\n- Case-insensitive command matching\n- Error handling and validation\n\n### Phase 3: TCP Socket Server\n- Socket programming with Python's `socket` library\n- Network communication over TCP/IP\n- Client-server architecture\n\n### Phase 4: Multi-Threaded Concurrency\n- Thread-per-client model using `threading` module\n- Thread-safe operations with locks\n- Concurrent client support\n\n### Phase 5: Data Persistence (AOF)\n- Append-Only File (AOF) for durability\n- Crash recovery and state restoration\n- Write-ahead logging\n\n## Installation\n\n```bash\ngit clone https://github.com/YOUR_USERNAME/mini-redis-python.git\ncd mini-redis-python\n```\n\n## Usage\n\nStart the server:\n```bash\npython mini_redis.py\n```\n\nConnect using telnet or netcat:\n```bash\ntelnet 127.0.0.1 6379\n# or\nnc 127.0.0.1 6379\n```\n\n## Commands\n\n- `SET key value` - Store a key-value pair\n- `GET key` - Retrieve a value\n- `DEL key` - Delete a key\n- `QUIT` - Disconnect from server\n\n## Example\n\n```bash\nSET username Alice\nOK\n\nGET username\nAlice\n\nDEL username\n(integer) 1\n\nGET username\n(nil)\n```\n\n## Architecture\n\n- **MiniRedis**: Core storage engine with thread-safe operations\n- **CommandParser**: Command parsing and dispatch\n- **PersistenceManager**: AOF-based durability\n- **RedisServer**: Multi-threaded TCP server\n\n## Technical Highlights\n\n- Thread-safe concurrent access using `threading.Lock()`\n- AOF persistence for crash recovery\n- Production-ready error handling\n- Clean, beginner-friendly code with extensive comments\n\n## Requirements\n\n- Python 3.6+\n- No external dependencies (uses only standard library)\n\n## License\n\nMIT License - Free to use for learning purposes\n\n## Author\n\nBuilt as a learning project to understand database internals and system design.\n"
+    },
+    {
+      "name": "IqraSayyed",
+      "fullName": "IqraSayyed/IqraSayyed",
+      "visibility": "public",
+      "description": "README.md file for the profile",
+      "url": "https://github.com/IqraSayyed/IqraSayyed",
+      "homepage": null,
+      "language": null,
+      "languages": {},
+      "topics": [],
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2025-09-07T07:22:30Z",
+      "pushedAt": "2026-11-22T11:48:29Z",
+      "archived": false,
+      "readme": "# Hey, I'm iqra! 🪄\n\n**A data science student with too many ideas and not enough hours in a day.**\n\nI started with curiosity, stayed for the problem-solving, and somehow ended up enjoying the process of turning messy data into something meaningful.\n\nI'm into data, technology, AI and building things that actually make sense (eventually).\n\nUsually found:\n- Building projects, breaking things, fixing them (sometimes), and learning something new every day.\n  \nI believe in figuring things out, asking too many questions, and learning by doing.\n\n**Still a work in progress. so is my code.**\n\n> Curious by nature. Analytical by choice. Building as i go.\n\nLet's connect: [linkedin](https://linkedin.com/in/iqra-sayyed-20995a377/)\n"
+    },
+    {
+      "name": "Student-Training-Portal",
+      "fullName": "IqraSayyed/Student-Training-Portal",
+      "visibility": "public",
+      "description": "A responsive Student Training Portal built with HTML, CSS and JavaScript, featuring student management, search and filtering, Local Storage, dark/light mode, form validation and Fetch API integration.",
+      "url": "https://github.com/IqraSayyed/Student-Training-Portal",
+      "homepage": "https://iqrasayyed.github.io/Student-Training-Portal/",
+      "language": "CSS",
+      "languages": {
+        "CSS": 16120,
+        "JavaScript": 8131,
+        "HTML": 4963
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2026-07-16T17:17:25Z",
+      "pushedAt": "2026-07-16T17:38:56Z",
+      "archived": false,
+      "readme": "# 🎓 Student Training Portal\n\nA responsive and interactive **Student Training Portal** built using **HTML, CSS, and JavaScript**. The application allows users to register and manage students, search and filter records, switch between light and dark themes, and explore live data fetched from a public API.\n\n## 🌐 Live Demo\n\n[View the Live Website](https://iqrasayyed.github.io/Student-Training-Portal/)\n\n## ✨ Features\n\n- 📱 Fully responsive design for desktop, tablet, and mobile\n- 👨‍🎓 Register new students with form validation\n- ✏️ Edit existing student details\n- 🗑️ Delete registered students\n- 🔍 Search students by name\n- 🎯 Filter students by course\n- 🔢 Display total number of students dynamically\n- 💾 Store student records using Local Storage\n- 🌙 Dark and Light theme with saved user preference\n- 🌐 Fetch and display user data from a public API\n- 🧭 Smooth navigation between different sections\n\n## 🛠️ Technologies Used\n\n- HTML5\n- CSS3\n- JavaScript\n- DOM Manipulation\n- Local Storage\n- JSON\n- Fetch API\n- Responsive Web Design\n\n## 💡 JavaScript Concepts Implemented\n\nThis project demonstrates several core JavaScript concepts, including:\n\n- Variables and functions\n- Arrays and objects\n- Event listeners\n- DOM manipulation\n- Form validation\n- `map()`\n- `filter()`\n- `reduce()`\n- `JSON.stringify()`\n- `JSON.parse()`\n- Local Storage\n- Fetch API\n\n## 📁 Project Structure\n\n```text\nStudent-Training-Portal/\n│\n├── index.html\n│\n├── css/\n│   └── style.css\n│\n├── js/\n│   └── script.js\n│\n└── README.md\n"
+    },
+    {
+      "name": "VIZORA",
+      "fullName": "IqraSayyed/VIZORA",
+      "visibility": "public",
+      "description": "Vizora - [Visualization & Insight Generation for Organized Research Analytics] is an intelligent data analysis engine that automates exploratory data analysis, data cleaning, visualization, and insight generation. It helps data scientists and analysts quickly understand datasets and discover patterns without manual effort.",
+      "url": "https://github.com/IqraSayyed/VIZORA",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 827780,
+        "Python": 15764
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2026-03-07T07:23:22Z",
+      "pushedAt": "2026-07-11T02:11:30Z",
+      "archived": false,
+      "readme": "# VIZORA\n\n**Vizora – Visualization & Insight Generation for Organized Research Analytics**\n\nVizora is an intelligent data analysis engine designed to automate **exploratory data analysis (EDA), data cleaning, visualization, and insight generation**.\nIt helps data scientists and analysts quickly understand datasets and discover patterns without manual effort.\n\n---\n\n## Project Overview\n\nData exploration is often time-consuming and repetitive. Vizora simplifies this process by automatically analyzing datasets and generating useful insights and visualizations.\n\nWith Vizora, users can:\n\n* Understand dataset structure instantly\n* Detect missing values and anomalies\n* Generate statistical summaries\n* Create meaningful visualizations\n* Discover relationships between variables\n\n---\n\n## Features\n\n* Automatic dataset analysis\n* Missing value detection\n* Outlier detection\n* Statistical summaries\n* Correlation analysis\n* Automatic visualizations\n* Data insight generation\n* Machine learning task detection (future)\n\n---\n\n## Tech Stack\n\nVizora is built using the following technologies:\n\n* **Python**\n* **Pandas**\n* **NumPy**\n* **Matplotlib**\n* **Seaborn**\n* **Jupyter Notebook**\n\n---\n\n## Current Project Structure\n\n```\nVIZORA\n│\n├── README.md\n└── auto_eda_engine.ipynb\n```\n\n---\n\n## Example Workflow\n\n```\nDataset\n   ↓\nVizora Analysis Engine\n   ↓\nData Cleaning & Summary\n   ↓\nVisualizations\n   ↓\nInsights\n```\n\n---\n\n## Future Improvements\n\nUpcoming features planned for Vizora:\n\n* Interactive web interface\n* Dataset upload system\n* AI-generated insights\n* Automated machine learning suggestions\n* Full dashboard for data visualization\n\n---\n\n## Project Status\n\n🚧 Currently in development\nInitial version of the **Auto-EDA engine** has been implemented.\n\n---\n\n## Author\n\n**Iqra Sayyed**\nBSc Data Science Student\n\n## Development Progress\nInitial version of Vizora created.\n---\n\n\n"
+    },
+    {
+      "name": "LearningPython",
+      "fullName": "IqraSayyed/LearningPython",
+      "visibility": "public",
+      "description": "In this repository, I will be learning Python following the https://github.com/Asabeneh/30-Days-Of-Python module",
+      "url": "https://github.com/IqraSayyed/LearningPython",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 32126
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2025-06-15T06:54:06Z",
+      "pushedAt": "2026-03-06T14:41:10Z",
+      "archived": false,
+      "readme": "# Learning Python 🐍\n\nThis repository contains my journey of learning Python.\n\nI am currently learning Python as part of my **BSc Data Science program**, and I am following the **30 Days of Python** learning module.\n\n---\n\n## 📚 Topics Covered\n\n- Python Basics\n- Variables\n- Input and Output\n- Conditional Statements\n- Loops\n- Functions\n\n---\n\n## 📂 Repository Structure\n\n```\nLearningPython\n│\n├── Day1.ipynb\n```\n\nMore days and exercises will be added as I continue learning.\n\n---\n\n## 🎯 Goal\n\nThe goal of this repository is to practice Python consistently and build a strong foundation for **Data Science and Machine Learning**.\n"
+    },
+    {
+      "name": "unit1",
+      "fullName": "IqraSayyed/unit1",
+      "visibility": "public",
+      "description": null,
+      "url": "https://github.com/IqraSayyed/unit1",
+      "homepage": null,
+      "language": null,
+      "languages": {},
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2025-12-12T02:56:56Z",
+      "pushedAt": "2026-03-06T02:18:46Z",
+      "archived": false,
+      "readme": "# unit1"
+    },
+    {
+      "name": "fast-api",
+      "fullName": "IqraSayyed/fast-api",
+      "visibility": "public",
+      "description": null,
+      "url": "https://github.com/IqraSayyed/fast-api",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 3205
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "createdAt": "2025-12-20T09:50:29Z",
+      "pushedAt": "2025-12-20T10:08:16Z",
+      "archived": false,
+      "readme": ""
+    }
+  ],
+  "derived": {
+    "languagesByBytes": [
+      {
+        "name": "Jupyter Notebook",
+        "bytes": 918190
+      },
+      {
+        "name": "Python",
+        "bytes": 207292
+      },
+      {
+        "name": "CSS",
+        "bytes": 16958
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 8994
+      },
+      {
+        "name": "HTML",
+        "bytes": 5630
+      }
+    ],
+    "featuredRepos": [
+      "glamour-us",
+      "One-Random-Thing",
+      "MicroRedis",
+      "stock-price-forecasting",
+      "Student-Training-Portal"
+    ]
+  },
+  "personalization": {
+    "title": "Data Science Student",
+    "tagline": "Data, technology, and AI — building things that make sense.",
+    "bio": "A data science student with too many ideas and not enough hours in a day. I turn messy data into something meaningful and build projects across data science, AI, and software engineering. Curious by nature, analytical by choice.",
+    "location": {
+      "city": "Mumbai",
+      "country": "India"
+    },
+    "email": "sayyediqra181@gmail.com",
+    "phone": null,
+    "website": null,
+    "socials": {
+      "github": "https://github.com/IqraSayyed",
+      "linkedin": "https://linkedin.com/in/iqra-sayyed-20995a377/",
+      "twitter": null
+    },
+    "experience": [
+      {
+        "id": "exp-1",
+        "company": "Independent",
+        "role": "Data Science Student & Builder",
+        "location": "",
+        "startDate": "2025-06",
+        "endDate": null,
+        "description": "Building projects across data science, AI, and software engineering — from an automated EDA and insight engine (VIZORA) and a multi-threaded Redis clone (MicroRedis) to a context-aware skincare recommendation engine (glamour-us).",
+        "current": true
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "institution": "",
+        "degree": "B.Sc.",
+        "field": "Data Science",
+        "startYear": "2025",
+        "endYear": "2028",
+        "location": "",
+        "details": ""
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Fluent"
+      }
+    ],
+    "skills": [
+      {
+        "category": "Data & Machine Learning",
+        "skills": "Python, Pandas, Jupyter, Exploratory Data Analysis, Time-Series Forecasting, TimesFM, LoRA, Hidden Markov Models, Mixture of Experts"
+      },
+      {
+        "category": "Engineering",
+        "skills": "TypeScript, JavaScript, HTML, CSS, TCP Networking, Redis, FastAPI"
+      },
+      {
+        "category": "Tools & Workflow",
+        "skills": "Git, GitHub, Jupyter Notebook, Data Visualization"
+      }
+    ],
+    "featuredRepos": [
+      "glamour-us",
+      "One-Random-Thing",
+      "MicroRedis",
+      "stock-price-forecasting",
+      "Student-Training-Portal"
+    ],
+    "blogMode": "sample",
+    "photo": null,
+    "resumeUrl": "/resume.pdf",
+    "certifications": [
+      {
+        "id": "cert-1",
+        "name": "Certification Name",
+        "issuer": "Issuing Organization",
+        "year": "Year",
+        "link": null
+      }
+    ],
+    "notes": "Replace the placeholder certification and public/resume.pdf with your own details."
+  }
+}

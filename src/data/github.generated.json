@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-12-05T14:22:39.525Z",
+  "profile": {
+    "login": "IqraSayyed",
+    "name": "Iqra Sayyed",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/216376239?v=4",
+    "htmlUrl": "https://github.com/IqraSayyed",
+    "company": null,
+    "blog": null,
+    "location": null,
+    "email": null,
+    "twitterUsername": null,
+    "bio": null,
+    "publicRepos": 11,
+    "followers": 13,
+    "following": 14,
+    "createdAt": "2025-06-15T06:51:06Z",
+    "updatedAt": "2026-11-15T17:02:48Z",
+    "readme": "# Hey, I'm iqra! 🪄\n\n**A data science student with too many ideas and not enough hours in a day.**\n\nI started with curiosity, stayed for the problem-solving, and somehow ended up enjoying the process of turning messy data into something meaningful.\n\nI'm into data, technology, AI and building things that actually make sense (eventually).\n\nUsually found:\n- Building projects, breaking things, fixing them (sometimes), and learning something new every day.\n  \nI believe in figuring things out, asking too many questions, and learning by doing.\n\n**Still a work in progress. so is my code.**\n\n> Curious by nature. Analytical by choice. Building as i go.\n\nLet's connect: [linkedin](https://linkedin.com/in/iqra-sayyed-20995a377/)\n"
+  },
+  "personalization": {
+    "title": "Data Science Student",
+    "tagline": "Data, technology, and AI — building things that make sense.",
+    "bio": "A data science student with too many ideas and not enough hours in a day. I turn messy data into something meaningful and build projects across data science, AI, and software engineering. Curious by nature, analytical by choice.",
+    "location": {
+      "city": "Mumbai",
+      "country": "India"
+    },
+    "email": "sayyediqra181@gmail.com",
+    "phone": null,
+    "website": null,
+    "socials": {
+      "github": "https://github.com/IqraSayyed",
+      "linkedin": "https://linkedin.com/in/iqra-sayyed-20995a377/",
+      "twitter": null
+    },
+    "experience": [
+      {
+        "id": "exp-1",
+        "company": "Independent",
+        "role": "Data Science Student & Builder",
+        "location": "",
+        "startDate": "2025-06",
+        "endDate": null,
+        "description": "Building projects across data science, AI, and software engineering — from an automated EDA and insight engine (VIZORA) and a multi-threaded Redis clone (MicroRedis) to a context-aware skincare recommendation engine (glamour-us).",
+        "current": true
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "institution": "",
+        "degree": "B.Sc.",
+        "field": "Data Science",
+        "startYear": "2025",
+        "endYear": "2028",
+        "location": "",
+        "details": ""
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Fluent"
+      }
+    ],
+    "skills": [
+      {
+        "category": "Data & Machine Learning",
+        "skills": "Python, Pandas, Jupyter, Exploratory Data Analysis, Time-Series Forecasting, TimesFM, LoRA, Hidden Markov Models, Mixture of Experts"
+      },
+      {
+        "category": "Engineering",
+        "skills": "TypeScript, JavaScript, HTML, CSS, TCP Networking, Redis, FastAPI"
+      },
+      {
+        "category": "Tools & Workflow",
+        "skills": "Git, GitHub, Jupyter Notebook, Data Visualization"
+      }
+    ],
+    "featuredRepos": [
+      "glamour-us",
+      "One-Random-Thing",
+      "MicroRedis",
+      "stock-price-forecasting",
+      "Student-Training-Portal"
+    ],
+    "blogMode": "sample",
+    "photo": null,
+    "resumeUrl": "/resume.pdf",
+    "certifications": [
+      {
+        "id": "cert-1",
+        "name": "Certification Name",
+        "issuer": "Issuing Organization",
+        "year": "Year",
+        "link": null
+      }
+    ],
+    "notes": "Replace the placeholder certification and public/resume.pdf with your own details."
+  },
+  "projects": [
+    {
+      "name": "glamour-us",
+      "description": "A context-aware skincare recommendation engine that builds personalized routines based on skin profile, goals, budget, and existing products.",
+      "url": "https://github.com/IqraSayyed/glamour-us",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 156855,
+        "Jupyter Notebook": 24205
+      },
+      "topics": [],
+      "stars": 1,
+      "createdAt": "2026-08-08T15:09:52Z",
+      "pushedAt": "2026-08-09T17:03:53Z",
+      "featured": true
+    },
+    {
+      "name": "One-Random-Thing",
+      "description": "A small interactive website that gives you one random thing to do, built with HTML, CSS, and JavaScript.",
+      "url": "https://github.com/IqraSayyed/One-Random-Thing",
+      "homepage": "https://iqrasayyed.github.io/One-Random-Thing/",
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 863,
+        "CSS": 838,
+        "HTML": 667
+      },
+      "topics": [],
+      "stars": 1,
+      "createdAt": "2026-10-02T06:42:12Z",
+      "pushedAt": "2026-12-05T12:40:17Z",
+      "featured": true
+    },
+    {
+      "name": "MicroRedis",
+      "description": "A multi-threaded Redis clone in Python with TCP networking, command parsing, and AOF persistence",
+      "url": "https://github.com/IqraSayyed/MicroRedis",
+      "homepage": null,
+      "language": "Python",
+      "languages": {
+        "Python": 31468
+      },
+      "topics": [],
+      "stars": 1,
+      "createdAt": "2026-09-02T12:54:18Z",
+      "pushedAt": "2026-09-02T13:40:52Z",
+      "featured": true
+    },
+    {
+      "name": "stock-price-forecasting",
+      "description": "Stock price decomposition and 5-day forecasting using moving averages and weekday seasonality.",
+      "url": "https://github.com/IqraSayyed/stock-price-forecasting",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 34079
+      },
+      "topics": [],
+      "stars": 0,
+      "createdAt": "2026-07-16T17:46:17Z",
+      "pushedAt": "2026-07-16T17:54:13Z",
+      "featured": true
+    },
+    {
+      "name": "Student-Training-Portal",
+      "description": "A responsive Student Training Portal built with HTML, CSS and JavaScript, featuring student management, search and filtering, Local Storage, dark/light mode, form validation and Fetch API integration.",
+      "url": "https://github.com/IqraSayyed/Student-Training-Portal",
+      "homepage": "https://iqrasayyed.github.io/Student-Training-Portal/",
+      "language": "CSS",
+      "languages": {
+        "CSS": 16120,
+        "JavaScript": 8131,
+        "HTML": 4963
+      },
+      "topics": [],
+      "stars": 0,
+      "createdAt": "2026-07-16T17:17:25Z",
+      "pushedAt": "2026-07-16T17:38:56Z",
+      "featured": true
+    },
+    {
+      "name": "VIZORA",
+      "description": "Vizora - [Visualization & Insight Generation for Organized Research Analytics] is an intelligent data analysis engine that automates exploratory data analysis, data cleaning, visualization, and insight generation. It helps data scientists and analysts quickly understand datasets and discover patterns without manual effort.",
+      "url": "https://github.com/IqraSayyed/VIZORA",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 827780,
+        "Python": 15764
+      },
+      "topics": [],
+      "stars": 0,
+      "createdAt": "2026-03-07T07:23:22Z",
+      "pushedAt": "2026-07-11T02:11:30Z",
+      "featured": false
+    },
+    {
+      "name": "LearningPython",
+      "description": "In this repository, I will be learning Python following the https://github.com/Asabeneh/30-Days-Of-Python module",
+      "url": "https://github.com/IqraSayyed/LearningPython",
+      "homepage": null,
+      "language": "Jupyter Notebook",
+      "languages": {
+        "Jupyter Notebook": 32126
+      },
+      "topics": [],
+      "stars": 0,
+      "createdAt": "2025-06-15T06:54:06Z",
+      "pushedAt": "2026-03-06T14:41:10Z",
+      "featured": false
+    }
+  ]
+}
