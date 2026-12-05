@@ -3,6 +3,12 @@ import data from "./github.generated.json";
 const info = data.profile;
 const personal = data.personalization;
 
+function resolveAsset(path: string | null): string | null {
+  if (!path) return null;
+  if (/^(?:[a-z]+:)?\/\//i.test(path) || path.startsWith("data:")) return path;
+  return `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+}
+
 export interface Profile {
   name: string;
   title: string;
@@ -27,8 +33,8 @@ export const profile: Profile = {
   email: personal.email,
   phone: personal.phone,
   website: personal.website,
-  resumeUrl: personal.resumeUrl,
-  avatar: personal.photo || info.avatarUrl,
+  resumeUrl: resolveAsset(personal.resumeUrl),
+  avatar: resolveAsset(personal.photo) || info.avatarUrl,
   bio: personal.bio,
   githubUrl: personal.socials.github ?? info.htmlUrl,
   linkedinUrl: personal.socials.linkedin,
