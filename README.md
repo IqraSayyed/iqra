@@ -77,6 +77,9 @@ src/
     blog.ts              Blog posts and comments
 scripts/
   fetch-github.mjs        Fetches public GitHub data into the files below
+  postbuild-404.mjs       Copies dist/index.html to dist/404.html
+.github/
+  workflows/deploy.yml    GitHub Pages build + deploy
 iqras-information.json    Full GitHub record + personalization block
 iqras-information.md      Human-readable summary of that record
 public/
@@ -119,10 +122,29 @@ feed them into the app. You can also edit `src/data/profile.ts` and
 
 Fonts and colors are configured in `src/index.css`.
 
+## Deploy to GitHub Pages
+
+This repo ships `.github/workflows/deploy.yml`, which builds the site and
+publishes `dist/` with GitHub's Pages actions.
+
+1. Push the repo to GitHub with `main` as the default branch.
+2. Open **Settings → Pages → Build and deployment** and set **Source** to
+   **GitHub Actions**. Do not use “Deploy from a branch”.
+3. Push to `main` (or run **Deploy to GitHub Pages** from the Actions tab).
+   The site publishes at `https://<user>.github.io/<repo>/`.
+4. Replace the placeholder `public/resume.pdf` before sharing the link.
+
+The workflow detects the repo name and sets `VITE_BASE_PATH` automatically
+(`/iqra/` for this project repo, or `/` for a `<user>.github.io` repo). It runs
+`npm ci` and `npm run build`, and the postbuild step copies `index.html` to
+`404.html` so client-side routes survive a refresh on GitHub Pages.
+
+If you use a custom domain, set `VITE_BASE_PATH=/` in the workflow (or remove
+the base-path step) so assets resolve from the domain root.
+
 ## Notes
 
-- The contact form and blog comments are front-end demos: they show toasts and
-  keep comments in memory. No data is sent to a server. Connect a backend or a
-  form service before collecting real submissions.
-- If you deploy to a subpath (for example GitHub Pages at `/iqra/`), set
-  `base` in `vite.config.ts` and add a SPA fallback so client-side routes work.
+- The contact form opens a `mailto:` draft if `personalization.email` is set;
+  otherwise it shows a notice. Blog comments are still in-memory demos.
+- The résumé link points at `/resume.pdf` and is resolved against the Vite base
+  path, so it works on subpath deployments.
