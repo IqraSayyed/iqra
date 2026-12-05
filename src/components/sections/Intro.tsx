@@ -36,7 +36,7 @@ export function Intro() {
               >
                 <img
                   src={profile.avatar}
-                  alt="Elena portrait"
+                  alt={profile.name}
                   className="w-full h-full object-cover"
                 />
               </motion.span>
@@ -64,16 +64,16 @@ export function Intro() {
               >
                 <img
                   src="https://images.pexels.com/photos/1766604/pexels-photo-1766604.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop"
-                  alt="Writing"
+                  alt="Notebook"
                   className="w-full h-full object-cover"
                 />
               </motion.span>
-              <span className="text-[hsl(42,70%,50%)]">writer</span>
-              who
+              <span className="text-[hsl(42,70%,50%)]">data science</span>
+              student who
             </span>
             <br />
             <span className="inline-flex items-center justify-center flex-wrap gap-x-4 gap-y-2">
-              crafts
+              builds
               <motion.span
                 initial={{ scale: 0.8, opacity: 0, y: 0 }}
                 animate={{ scale: 1, opacity: 1, y: [0, -4, 0] }}
@@ -91,11 +91,11 @@ export function Intro() {
               >
                 <img
                   src="https://images.pexels.com/photos/1172018/pexels-photo-1172018.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop"
-                  alt="Stories"
+                  alt="Ideas"
                   className="w-full h-full object-cover"
                 />
               </motion.span>
-              <span className="italic text-[hsl(42,70%,50%)]">stories</span>
+              <span className="italic text-[hsl(42,70%,50%)]">things</span>
               <span className="opacity-60">&quot;</span>
             </span>
           </h1>
@@ -106,22 +106,46 @@ export function Intro() {
             transition={{ delay: 1, duration: 0.6 }}
             className="mt-16 flex flex-wrap justify-center gap-12"
           >
-            <EditorialLink
-              href={`https://maps.google.com/?q=${encodeURIComponent(
-                profile.location.city,
-              )}`}
-              external
-            >
-              <span className="italic">{profile.location.city}</span>
+            {profile.location && (
+              <EditorialLink
+                href={`https://maps.google.com/?q=${encodeURIComponent(
+                  profile.location.city,
+                )}`}
+                external
+              >
+                <span className="italic">{profile.location.city}</span>
+              </EditorialLink>
+            )}
+            {profile.email && (
+              <EditorialLink href={`mailto:${profile.email}`}>
+                {profile.email}
+              </EditorialLink>
+            )}
+            {profile.phone && (
+              <EditorialLink
+                href={`tel:${profile.phone.replace(/\s/g, "")}`}
+              >
+                <span className="italic">{profile.phone}</span>
+              </EditorialLink>
+            )}
+            {profile.resumeUrl && (
+              <EditorialLink href={profile.resumeUrl} external>
+                <span className="italic">Résumé</span>
+              </EditorialLink>
+            )}
+            <EditorialLink href={profile.githubUrl} external>
+              <span className="italic">GitHub</span>
             </EditorialLink>
-            <EditorialLink href={`mailto:${profile.email}`}>
-              {profile.email}
-            </EditorialLink>
-            <EditorialLink
-              href={`tel:${profile.phone.replace(/\s/g, "")}`}
-            >
-              <span className="italic">{profile.phone}</span>
-            </EditorialLink>
+            {profile.linkedinUrl && (
+              <EditorialLink href={profile.linkedinUrl} external>
+                <span className="italic">LinkedIn</span>
+              </EditorialLink>
+            )}
+            {profile.twitterUrl && (
+              <EditorialLink href={profile.twitterUrl} external>
+                <span className="italic">Twitter</span>
+              </EditorialLink>
+            )}
           </motion.div>
         </motion.div>
       </div>

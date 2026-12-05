@@ -1,3 +1,5 @@
+import data from "./github.generated.json";
+
 export interface Experience {
   id: string;
   company: string;
@@ -30,103 +32,28 @@ export interface SkillCategory {
   skills: string;
 }
 
-export const experience: Experience[] = [
-  {
-    id: "exp-1",
-    company: "Independent",
-    role: "Brand Strategist & Writer",
-    location: "Brooklyn, NY",
-    startDate: "2020-01",
-    endDate: null,
-    description:
-      "Working with founders, agencies, and creative teams to shape brand narratives. Recent clients include a climate tech startup (Series B), a heritage fashion house, and a James Beard-nominated restaurant group. I lead naming projects, develop voice guidelines, and write the words that matter most.",
-    current: true,
-  },
-  {
-    id: "exp-2",
-    company: "Wieden+Kennedy",
-    role: "Senior Copywriter",
-    location: "New York, NY",
-    startDate: "2016-03",
-    endDate: "2019-12",
-    description:
-      "Crafted campaigns for Nike, Coca-Cola, and Airbnb. Led a team of three writers on the Nike Women's account, producing work that earned a Cannes Lion and a One Show pencil. Developed long-form editorial content and brand manifestos that shaped global messaging strategies.",
-    current: false,
-  },
-  {
-    id: "exp-3",
-    company: "McSweeney's",
-    role: "Associate Editor",
-    location: "San Francisco, CA",
-    startDate: "2013-06",
-    endDate: "2016-02",
-    description:
-      "Edited fiction and nonfiction for the quarterly journal and website. Managed relationships with emerging writers, commissioned essays, and helped shape the editorial voice that McSweeney's is known for. Published my own short fiction during this time.",
-    current: false,
-  },
-  {
-    id: "exp-4",
-    company: "The Paris Review",
-    role: "Editorial Assistant",
-    location: "New York, NY",
-    startDate: "2011-09",
-    endDate: "2013-05",
-    description:
-      "First reader for fiction submissions, fact-checker for interviews, and occasional contributor to the Daily. Learned the craft of editing from masters and developed a deep appreciation for the sentence.",
-    current: false,
-  },
-];
+export interface Certification {
+  id: string;
+  name: string;
+  issuer: string;
+  year: string;
+  link: string | null;
+}
 
-export const education: Education[] = [
-  {
-    id: "edu-1",
-    institution: "Columbia University",
-    degree: "Master of Fine Arts",
-    field: "Creative Writing",
-    startYear: "2009",
-    endYear: "2011",
-    location: "New York, NY",
-    details: "Fiction concentration. Thesis advised by Ben Marcus.",
-  },
-  {
-    id: "edu-2",
-    institution: "University of Michigan",
-    degree: "Bachelor of Arts",
-    field: "English Literature & French",
-    startYear: "2005",
-    endYear: "2009",
-    location: "Ann Arbor, MI",
-    details: "Hopwood Award for Short Fiction",
-  },
-];
+const personal = data.personalization;
 
-export const languages: Language[] = [
-  { language: "English", proficiency: "Native" },
-  { language: "French", proficiency: "Fluent" },
-  { language: "Spanish", proficiency: "Conversational" },
-  { language: "Italian", proficiency: "Reading" },
-];
-
-export const skillCategories: SkillCategory[] = [
-  {
-    category: "Writing",
-    skills:
-      "Brand Copywriting, Long-form Editorial, Manifestos, Naming, Taglines, Tone of Voice",
-  },
-  {
-    category: "Strategy",
-    skills:
-      "Brand Positioning, Audience Research, Messaging Architecture, Content Systems",
-  },
-  {
-    category: "Collaboration",
-    skills:
-      "Workshop Facilitation, Creative Direction, Client Presentations, Team Leadership",
-  },
-];
+export const experience = personal.experience as unknown as Experience[];
+export const education = personal.education as unknown as Education[];
+export const languages = personal.languages as unknown as Language[];
+export const skillCategories = personal.skills as unknown as SkillCategory[];
+export const certifications =
+  personal.certifications as unknown as Certification[];
 
 export function formatMonthYear(value: string): string {
-  return new Date(value).toLocaleDateString("en-US", {
+  if (!value) return "";
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toLocaleDateString("en-US", {
     month: "short",
     year: "numeric",
   });

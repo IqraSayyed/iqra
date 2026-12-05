@@ -36,7 +36,8 @@ export default function Blog() {
             </span>
           </h1>
           <p className="mt-6 text-lg text-[hsl(30,10%,40%)] font-sans max-w-xl mx-auto">
-            Essays on writing, creativity, and the craft of storytelling.
+            Notes on data, technology, and the things I&apos;m learning. Sample
+            posts for now — swap in your own writing.
           </p>
         </motion.div>
       </div>

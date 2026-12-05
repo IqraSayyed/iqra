@@ -34,17 +34,21 @@ export function Education() {
                     <div className="flex items-center gap-3">
                       <Star active className="hidden md:block" />
                       <span className="font-sans text-sm text-[hsl(30,10%,50%)]">
-                        {item.startYear} — {item.endYear}
+                        {[item.startYear, item.endYear]
+                          .filter(Boolean)
+                          .join(" — ")}
                       </span>
                     </div>
                   </div>
                   <div className="flex-1">
                     <h3 className="font-serif text-3xl md:text-4xl text-[hsl(30,10%,15%)] mb-2">
-                      {item.degree} in {item.field}
+                      {[item.degree, item.field].filter(Boolean).join(" in ")}
                     </h3>
-                    <p className="font-serif text-xl md:text-2xl text-[hsl(42,70%,50%)] italic mb-2">
-                      {item.institution}
-                    </p>
+                    {item.institution && (
+                      <p className="font-serif text-xl md:text-2xl text-[hsl(42,70%,50%)] italic mb-2">
+                        {item.institution}
+                      </p>
+                    )}
                     {item.details && (
                       <p className="font-sans text-[hsl(30,10%,40%)]">
                         {item.details}

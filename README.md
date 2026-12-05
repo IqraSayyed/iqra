@@ -63,25 +63,59 @@ src/
     sections/            Home page sections (Intro, About, Skills, …)
   pages/
     Home.tsx             Resume homepage with scroll-spy sidebar
+    Projects.tsx         GitHub projects listing
     Blog.tsx             Blog listing
     BlogPost.tsx         Article page with comments
     Contact.tsx          Contact form
     StyleGuide.tsx       Design system reference
     NotFound.tsx         404 page
   data/
-    profile.ts           Name, bio, email, avatar
+    github.generated.json  Profile + projects generated from GitHub
+    profile.ts           Name, title, bio, links, avatar
     resume.ts            Experience, education, languages, skills
+    projects.ts          Projects derived from github.generated.json
     blog.ts              Blog posts and comments
-reference/               Extracted original build (gitignored, for reference)
+scripts/
+  fetch-github.mjs        Fetches public GitHub data into the files below
+iqras-information.json    Full GitHub record + personalization block
+iqras-information.md      Human-readable summary of that record
+public/
+  resume.pdf              Placeholder CV — replace with your own PDF
+reference/                Extracted original build (gitignored, for reference)
 ```
+
+## Personalization data
+
+`iqras-information.json` at the repo root is the source record for the
+portfolio. It holds the GitHub profile, all public repositories (metadata,
+language breakdown, README text), and a `personalization` block for details that
+GitHub does not provide (location, email, education, human languages, and so on).
+
+To refresh it from the GitHub API:
+
+```bash
+node scripts/fetch-github.mjs
+```
+
+The script uses the `GITHUB_TOKEN` environment variable if set, otherwise the
+token from `gh auth token`. It rewrites `iqras-information.json`,
+`iqras-information.md`, and `src/data/github.generated.json`, while preserving
+any existing `personalization` values.
+
+After updating, fill the remaining fields in the `personalization` block of
+`iqras-information.json` and re-run the script (or edit the generated file) to
+feed them into the app. You can also edit `src/data/profile.ts` and
+`src/data/resume.ts` directly.
 
 ## Customize content
 
-Edit the files in `src/data/` to replace the placeholder persona:
-
-- `profile.ts` — name, title, location, email, phone, avatar, bio
-- `resume.ts` — work experience, education, languages, skills
-- `blog.ts` — blog posts, images, and comments
+- `iqras-information.json` — GitHub data + personalization (email, location,
+  education, certifications, résumé URL, languages, featured projects)
+- `public/resume.pdf` — placeholder CV; replace it with your real PDF
+- `src/data/profile.ts` — name, title, bio, social links, avatar
+- `src/data/resume.ts` — experience, education, certifications, languages, skills
+- `src/data/projects.ts` — projects shown on the Projects page
+- `src/data/blog.ts` — blog posts, images, and comments (currently samples)
 
 Fonts and colors are configured in `src/index.css`.
 

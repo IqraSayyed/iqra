@@ -21,19 +21,49 @@ export function ContactCta() {
             <Star active /> Let&apos;s{" "}
             <span className="italic text-[hsl(42,70%,50%)]">talk</span>
           </h2>
-          <EditorialLink href="/contact">{profile.email}</EditorialLink>
+          <EditorialLink href="/contact">Get in touch</EditorialLink>
           <div className="mt-16 flex flex-col items-center gap-4">
             <div className="flex justify-center gap-4">
               <Star active />
               <Star />
               <Star active />
             </div>
-            <Link
-              to="/style-guide"
-              className="font-sans text-xs text-[hsl(30,10%,60%)] hover:text-[hsl(42,70%,50%)] transition-colors"
-            >
-              Style Guide
-            </Link>
+            <div className="flex items-center gap-6">
+              <a
+                href={profile.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-sans text-xs text-[hsl(30,10%,60%)] hover:text-[hsl(42,70%,50%)] transition-colors"
+              >
+                GitHub
+              </a>
+              {profile.linkedinUrl && (
+                <a
+                  href={profile.linkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-sans text-xs text-[hsl(30,10%,60%)] hover:text-[hsl(42,70%,50%)] transition-colors"
+                >
+                  LinkedIn
+                </a>
+              )}
+              {profile.resumeUrl && (
+                <a
+                  href={profile.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-sans text-xs text-[hsl(30,10%,60%)] hover:text-[hsl(42,70%,50%)] transition-colors"
+                >
+                  Résumé
+                </a>
+              )}
+              <Link
+                to="/style-guide"
+                className="font-sans text-xs text-[hsl(30,10%,60%)] hover:text-[hsl(42,70%,50%)] transition-colors"
+              >
+                Style Guide
+              </Link>
+            </div>
           </div>
         </motion.div>
       </div>

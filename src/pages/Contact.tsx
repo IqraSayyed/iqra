@@ -16,15 +16,19 @@ export default function Contact() {
     email: "",
     message: "",
   });
-  const [sending, setSending] = useState(false);
-
-  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    setSending(true);
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    toast.success("Message sent! I'll get back to you soon.");
+    if (!profile.email) {
+      toast.error(
+        "The contact form isn't connected yet — reach out via GitHub or LinkedIn.",
+      );
+      return;
+    }
+    const subject = encodeURIComponent(`Portfolio message from ${form.name}`);
+    const body = encodeURIComponent(`${form.message}\n\n— ${form.name} (${form.email})`);
+    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
+    toast.success("Opening your email app…");
     setForm({ name: "", email: "", message: "" });
-    setSending(false);
   };
 
   const inputClasses =
@@ -153,12 +157,11 @@ export default function Contact() {
 
               <motion.button
                 type="submit"
-                disabled={sending}
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full mt-8 px-8 py-4 bg-[hsl(30,10%,15%)] text-[hsl(30,25%,95%)] rounded-full font-sans text-sm tracking-wide hover:bg-[hsl(30,10%,25%)] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full mt-8 px-8 py-4 bg-[hsl(30,10%,15%)] text-[hsl(30,25%,95%)] rounded-full font-sans text-sm tracking-wide hover:bg-[hsl(30,10%,25%)] transition-colors"
               >
-                {sending ? "Sending..." : "Send Message →"}
+                Send Message →
               </motion.button>
             </motion.form>
 
@@ -168,24 +171,63 @@ export default function Contact() {
               transition={{ delay: 0.8, duration: 0.6 }}
               className="mt-16 flex flex-wrap justify-center gap-8 text-sm text-[hsl(30,10%,40%)] font-sans"
             >
+              {profile.email && (
+                <div>
+                  <span className="uppercase tracking-wider text-xs opacity-60">
+                    Email
+                  </span>
+                  <a
+                    href={`mailto:${profile.email}`}
+                    className="mt-1 block hover:text-[hsl(42,70%,45%)] transition-colors"
+                  >
+                    {profile.email}
+                  </a>
+                </div>
+              )}
+              {profile.phone && (
+                <div>
+                  <span className="uppercase tracking-wider text-xs opacity-60">
+                    Phone
+                  </span>
+                  <p className="mt-1">{profile.phone}</p>
+                </div>
+              )}
+              {profile.location && (
+                <div>
+                  <span className="uppercase tracking-wider text-xs opacity-60">
+                    Location
+                  </span>
+                  <p className="mt-1">{profile.location.city}</p>
+                </div>
+              )}
               <div>
                 <span className="uppercase tracking-wider text-xs opacity-60">
-                  Email
+                  GitHub
                 </span>
-                <p className="mt-1">{profile.email}</p>
+                <a
+                  href={profile.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 block hover:text-[hsl(42,70%,45%)] transition-colors"
+                >
+                  @{profile.githubUrl.split("/").pop()}
+                </a>
               </div>
-              <div>
-                <span className="uppercase tracking-wider text-xs opacity-60">
-                  Phone
-                </span>
-                <p className="mt-1">{profile.phone}</p>
-              </div>
-              <div>
-                <span className="uppercase tracking-wider text-xs opacity-60">
-                  Location
-                </span>
-                <p className="mt-1">{profile.location.city}</p>
-              </div>
+              {profile.linkedinUrl && (
+                <div>
+                  <span className="uppercase tracking-wider text-xs opacity-60">
+                    LinkedIn
+                  </span>
+                  <a
+                    href={profile.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 block hover:text-[hsl(42,70%,45%)] transition-colors"
+                  >
+                    Connect
+                  </a>
+                </div>
+              )}
             </motion.div>
           </motion.div>
         </div>

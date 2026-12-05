@@ -6,16 +6,31 @@ import { About } from "../components/sections/About";
 import { Skills } from "../components/sections/Skills";
 import { Experience } from "../components/sections/Experience";
 import { Education } from "../components/sections/Education";
+import { Certifications } from "../components/sections/Certifications";
 import { Languages } from "../components/sections/Languages";
+import { FeaturedProjects } from "../components/sections/FeaturedProjects";
 import { ContactCta } from "../components/sections/ContactCta";
+import {
+  certifications,
+  education,
+  experience,
+  languages,
+} from "../data/resume";
 
 const sections = [
   { id: "intro", label: "Intro" },
   { id: "about", label: "About" },
   { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
-  { id: "education", label: "Education" },
-  { id: "languages", label: "Languages" },
+  ...(experience.length > 0
+    ? [{ id: "experience", label: "Experience" }]
+    : []),
+  { id: "projects", label: "Projects" },
+  ...(education.length > 0 ? [{ id: "education", label: "Education" }] : []),
+  ...(certifications.length > 0
+    ? [{ id: "certifications", label: "Certifications" }]
+    : []),
+  ...(languages.length > 0 ? [{ id: "languages", label: "Languages" }] : []),
+  { id: "contact", label: "Contact" },
 ];
 
 export default function Home() {
@@ -81,9 +96,11 @@ export default function Home() {
       <Intro />
       <About />
       <Skills />
-      <Experience />
-      <Education />
-      <Languages />
+      {experience.length > 0 && <Experience />}
+      <FeaturedProjects />
+      {education.length > 0 && <Education />}
+      {certifications.length > 0 && <Certifications />}
+      {languages.length > 0 && <Languages />}
       <ContactCta />
     </div>
   );
