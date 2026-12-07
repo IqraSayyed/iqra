@@ -17,9 +17,14 @@ export function About() {
             <Star active /> About{" "}
             <span className="italic text-[hsl(42,70%,50%)]">me</span>
           </h2>
-          <p className="font-serif text-2xl md:text-3xl text-[hsl(30,10%,35%)] leading-relaxed">
-            {profile.bio}
-          </p>
+          <div className="space-y-6 font-serif text-2xl md:text-3xl text-[hsl(30,10%,35%)] leading-relaxed">
+            {profile.bio
+              .split(/\n\s*\n/)
+              .filter(Boolean)
+              .map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
+          </div>
         </motion.div>
       </div>
     </section>

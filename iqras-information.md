@@ -16,7 +16,11 @@ Generated from the GitHub API on 12/5/2026, 7:52:39 PM.
 
 ## Bio
 
-A data science student with too many ideas and not enough hours in a day. I turn messy data into something meaningful and build projects across data science, AI, and software engineering. Curious by nature, analytical by choice.
+A Data Science student trying to make sense of data, technology, and occasionally her own project ideas.
+
+I enjoy solving problems, exploring new technologies, and building things just to see if I can. Interested in Machine Learning, AI, and Software Engineering and maybe more.
+
+Do I have everything figured out? Absolutely not. Am I going to try anyway? Obviously.
 
 ## Experience
 
@@ -27,9 +31,11 @@ A data science student with too many ideas and not enough hours in a day. I turn
 
 ## Education
 
-### B.Sc. in Data Science
+### BSc in Data Science — SDBI - School Of Data Science & Business Intelligence
 
 - Years: 2025 — 2028
+- Location: Mumbai, Maharashtra, India
+- First-year Data Science student at SDBI, eager to learn, explore, and grow in the data-driven world.
 
 ## Human languages
 
@@ -47,7 +53,12 @@ A data science student with too many ideas and not enough hours in a day. I turn
 
 ## Certifications
 
-- Certification Name — Issuing Organization, Year
+- Data Labeling Job Simulation — Forage, Dec 2025
+- Data Science Job Simulation — Forage, Dec 2025
+- Generative AI for Beginners — Simplilearn, Dec 2025
+- R Programming for Beginners — Simplilearn, Dec 2025
+- Cyber Job Simulation — Deloitte, Nov 2025
+- Microsoft Excel - Beginners to Advance with Example — Udemy, Nov 2025
 
 ## Featured projects
 
@@ -108,5 +119,4 @@ A responsive Student Training Portal built with HTML, CSS and JavaScript, featur
 
 - phone (optional)
 - website (optional)
-- education institution
 - custom photo (optional)

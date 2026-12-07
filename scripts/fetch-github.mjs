@@ -18,7 +18,7 @@ const SKIP_PROJECTS = ["iqra", "IqraSayyed"];
 const DEFAULT_PERSONALIZATION = {
   title: "Data Science Student",
   tagline: "Data, technology, and AI — building things that make sense.",
-  bio: "A data science student with too many ideas and not enough hours in a day. I turn messy data into something meaningful and build projects across data science, AI, and software engineering. Curious by nature, analytical by choice.",
+  bio: "A Data Science student trying to make sense of data, technology, and occasionally her own project ideas.\n\nI enjoy solving problems, exploring new technologies, and building things just to see if I can. Interested in Machine Learning, AI, and Software Engineering and maybe more.\n\nDo I have everything figured out? Absolutely not. Am I going to try anyway? Obviously.",
   location: null,
   email: null,
   phone: null,
@@ -41,7 +41,18 @@ const DEFAULT_PERSONALIZATION = {
       current: true,
     },
   ],
-  education: [],
+  education: [
+    {
+      id: "edu-1",
+      institution: "SDBI - School Of Data Science & Business Intelligence",
+      degree: "Bachelor in Data Science",
+      field: "",
+      startYear: "2025",
+      endYear: "2028",
+      location: "",
+      details: "",
+    },
+  ],
   languages: [],
   skills: [
     {
@@ -63,8 +74,52 @@ const DEFAULT_PERSONALIZATION = {
   blogMode: "sample",
   photo: null,
   resumeUrl: null,
-  certifications: [],
-  notes: "",
+  certifications: [
+    {
+      id: "cert-1",
+      name: "Data Labeling Job Simulation",
+      issuer: "Forage",
+      year: "2025",
+      link: "https://www.theforage.com/completion-certificates/HgpPSsyQpzob6HEh9/Fnbjyox4Y4SciuEGF_HgpPSsyQpzob6HEh9_6906168ef292034ffef914c5_1765642834820_completion_certificate.pdf",
+    },
+    {
+      id: "cert-2",
+      name: "Data Science Job Simulation",
+      issuer: "Forage",
+      year: "2025",
+      link: "https://www.theforage.com/completion-certificates/tMjbs76F526fF5v3G/NjynCWzGSaWXQCxSX_tMjbs76F526fF5v3G_6906168ef292034ffef914c5_1765697921273_completion_certificate.pdf",
+    },
+    {
+      id: "cert-3",
+      name: "Generative AI for Beginners",
+      issuer: "Simplilearn",
+      year: "2025",
+      link: "https://simpli-web.app.link/e/Kt0dX1za4Yb",
+    },
+    {
+      id: "cert-4",
+      name: "R Programming for Beginners",
+      issuer: "Simplilearn",
+      year: "2025",
+      link: "https://simpli-web.app.link/e/lC0TA8nh4Yb",
+    },
+    {
+      id: "cert-5",
+      name: "Cyber Job Simulation",
+      issuer: "Forage",
+      year: "2025",
+      link: "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/E9pA6qsdbeyEkp3ti_9PBTqmSxAf6zZTseP_6906168ef292034ffef914c5_1762008463832_completion_certificate.pdf",
+    },
+    {
+      id: "cert-6",
+      name: "Microsoft Excel - Beginners to Advance with Example",
+      issuer: "Udemy",
+      year: "2025",
+      link: "https://www.udemy.com/certificate/UC-e762a2bb-b5b7-4c5a-ac8c-726345bfaaad/",
+    },
+  ],
+  notes:
+    "Certifications and education synced from LinkedIn. Replace public/resume.pdf with the latest CV when available.",
 };
 
 function getToken() {

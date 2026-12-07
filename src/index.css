@@ -15,6 +15,120 @@ body {
   background-color: hsl(30, 25%, 95%);
   color: hsl(30, 10%, 15%);
   font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 72rem;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 2rem;
+  }
+}
+
+section:not(#intro) {
+  padding-block: 3rem;
+}
+
+@media (min-width: 768px) {
+  section:not(#intro) {
+    padding-block: 4.5rem;
+  }
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+section[id] h2 {
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+#skills h3 {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+p:not([class*="max-w-"]) {
+  max-width: 65ch;
+}
+
+.text-xs {
+  font-size: 0.8125rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding-left: 11rem;
+  }
+}
+
+button[type="submit"] {
+  font-size: 1rem;
+  min-height: 44px;
+}
+
+input[class],
+textarea[class] {
+  font-size: 1.0625rem;
+}
+
+#intro a > span:first-child {
+  font-size: 1.0625rem;
+}
+
+#contact a > span:first-child {
+  font-size: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  #intro > .container {
+    text-align: left;
+  }
+
+  #intro h1 > .inline-flex {
+    justify-content: flex-start;
+  }
+
+  #intro .max-w-6xl > div:last-child {
+    justify-content: flex-start;
+  }
+}
+
+#projects .grid,
+.max-w-5xl.grid {
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+#projects .grid > *,
+.max-w-5xl.grid > * {
+  height: 100%;
+}
+
+@media (min-width: 640px) {
+  #projects .grid,
+  .max-w-5xl.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  #projects .grid,
+  .max-w-5xl.grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
