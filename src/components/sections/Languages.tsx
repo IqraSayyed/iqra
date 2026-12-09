@@ -32,10 +32,10 @@ export function Languages() {
               >
                 <Star active />
                 <div>
-                  <span className="font-serif text-2xl md:text-3xl text-[hsl(30,10%,15%)]">
+                  <span className="font-serif text-xl md:text-2xl text-[hsl(30,10%,15%)]">
                     {item.language}
                   </span>
-                  <span className="font-serif text-lg md:text-xl text-[hsl(30,10%,50%)] italic ml-3">
+                  <span className="font-serif text-base text-[hsl(30,10%,50%)] italic ml-3">
                     {item.proficiency}
                   </span>
                 </div>

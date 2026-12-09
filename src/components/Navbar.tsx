@@ -37,7 +37,7 @@ export function Navbar({
             <Link
               key={link.href}
               to={link.href}
-              className={`font-sans text-[0.8125rem] tracking-wide transition-colors ${
+              className={`font-sans text-[0.75rem] tracking-wide transition-colors ${
                 pathname === link.href
                   ? "text-[hsl(30,10%,15%)]"
                   : "text-[hsl(30,10%,50%)] hover:text-[hsl(30,10%,15%)]"
@@ -51,13 +51,13 @@ export function Navbar({
 
       <nav
         aria-label="Site pages"
-        className="hidden lg:flex fixed right-8 top-24 z-50 flex-col items-end gap-1"
+        className="hidden lg:flex fixed left-8 top-24 z-50 flex-col items-start gap-1"
       >
         {links.map((link) => (
           <Link
             key={link.href}
             to={link.href}
-            className={`block py-1 font-sans text-[0.8125rem] uppercase tracking-[0.16em] transition-colors ${
+            className={`block py-1 font-sans text-[0.75rem] uppercase tracking-[0.16em] transition-colors ${
               pathname === link.href
                 ? "text-[hsl(30,10%,15%)]"
                 : "text-[hsl(30,10%,50%)] hover:text-[hsl(30,10%,15%)]"
@@ -71,22 +71,22 @@ export function Navbar({
       {sections.length > 0 && (
         <nav
           aria-label="Page sections"
-          className="hidden lg:flex fixed left-8 top-24 bottom-8 z-50 w-36 flex-col"
+          className="hidden lg:block sticky top-0 z-50 border-b border-[hsl(30,15%,88%)] bg-[hsl(30,25%,95%)]/85 backdrop-blur"
         >
-          <ul className="space-y-2.5 pr-1">
+          <ul className="mx-auto flex h-[44px] max-w-6xl items-center justify-center gap-5 overflow-x-auto px-4">
             {sections.map((section) => (
-              <li key={section.id}>
+              <li key={section.id} className="shrink-0">
                 <button
                   type="button"
                   onClick={() => onSectionClick?.(section.id)}
-                  className="group flex items-center gap-3 text-left"
+                  className="group flex items-center gap-2 text-left"
                 >
                   <Star
                     active={active === section.id}
-                    className="text-xs group-hover:text-[hsl(42,70%,50%)]"
+                    className="text-[0.5rem] group-hover:text-[hsl(42,70%,50%)]"
                   />
                   <span
-                    className={`font-sans text-[0.8125rem] transition-colors ${
+                    className={`font-sans text-[0.75rem] transition-colors ${
                       active === section.id
                         ? "text-[hsl(30,10%,15%)]"
                         : "text-[hsl(30,10%,50%)] group-hover:text-[hsl(42,70%,45%)]"
